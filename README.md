@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Esta ontología está DEPRECADA** desde noviembre de 2026 y ya no se mantiene.
+> Ha sido sustituida por la **[Ontología EDINT de Organizaciones](https://edint.es/def/organizaciones)** ([repositorio](https://github.com/EDINT-Ontologia/edint-ontologia-organizaciones)), desarrollada en el Espacio de Datos de Territorios Inteligentes (EDINT) promovido por la FEMP como actualización de este vocabulario.
+> Las URIs `http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#` se mantienen por compatibilidad, pero se recomienda usar la nueva ontología en nuevas publicaciones y migrar los datos existentes.
+>
+> **This ontology is DEPRECATED** and no longer maintained. It has been superseded by the [EDINT Organizations ontology](https://edint.es/def/organizaciones).
+
 Este repositorio contiene el material relacionado con el vocabulario sobre organismos para España, que a partir del 25 de julio de 2018 se comenzará a identificar (y publicar) en la siguiente URI:
 
 http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion
