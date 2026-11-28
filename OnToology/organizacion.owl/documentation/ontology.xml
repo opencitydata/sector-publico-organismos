@@ -462,6 +462,113 @@ Probablemente esta clase será eliminada en posteriores versiones del vocabulari
     <owl:NamedIndividual rdf:about="http://vocab.linkeddata.es/datosabiertos/kos/sector-publico/organizacion/tipo-entidad">
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     </owl:NamedIndividual>
+    <!-- Deprecación: sustituida por EDINT (https://edint.es) (2026-11-28) -->
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones"/>
+        <rdfs:comment xml:lang="es">ONTOLOGÍA DEPRECADA desde noviembre de 2026; ya no se mantiene. Ha sido sustituida por la Ontología EDINT de Organizaciones (https://edint.es/def/organizaciones), desarrollada en el Espacio de Datos de Territorios Inteligentes (EDINT). Las URIs de esta ontología se mantienen por compatibilidad, pero se recomienda usar la nueva ontología en nuevas publicaciones y migrar los datos existentes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">DEPRECATED ONTOLOGY since November 2026; no longer maintained. It has been superseded by the EDINT Organizations ontology (https://edint.es/def/organizaciones), developed in the EDINT data space. The IRIs of this ontology are kept for backwards compatibility, but the new ontology should be used for new data.</rdfs:comment>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-28</dcterms:modified>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones"/>
+        <rdfs:comment xml:lang="es">ONTOLOGÍA DEPRECADA desde noviembre de 2026; ya no se mantiene. Ha sido sustituida por la Ontología EDINT de Organizaciones (https://edint.es/def/organizaciones), desarrollada en el Espacio de Datos de Territorios Inteligentes (EDINT). Las URIs de esta ontología se mantienen por compatibilidad, pero se recomienda usar la nueva ontología en nuevas publicaciones y migrar los datos existentes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">DEPRECATED ONTOLOGY since November 2026; no longer maintained. It has been superseded by the EDINT Organizations ontology (https://edint.es/def/organizaciones), developed in the EDINT data space. The IRIs of this ontology are kept for backwards compatibility, but the new ontology should be used for new data.</rdfs:comment>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-28</dcterms:modified>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#EntidadDerechoPublico">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones#PublicLawEntity"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. Sustituido por edintorg:PublicLawEntity en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. Replaced by edintorg:PublicLawEntity in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#UnidadOrganica">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones#OrganicUnit"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. Sustituido por edintorg:OrganicUnit en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. Replaced by edintorg:OrganicUnit in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#Oficina">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. No tiene equivalente en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. It has no equivalent in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#UGEP">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. No tiene equivalente en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. It has no equivalent in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#ambitoCompetencias">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <rdfs:seeAlso rdf:resource="https://edint.es/def/organizaciones#hasCompetenceRegion"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. No tiene un equivalente exacto; el más próximo en la Ontología EDINT de Organizaciones es edintorg:hasCompetenceRegion. El rango pasa a ser una región administrativa de DBpedia.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. It has no exact equivalent; the closest in the EDINT Organizations ontology is edintorg:hasCompetenceRegion. The range becomes a DBpedia administrative region.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#estadoEntidad">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones#hasOrganizationStatus"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. Sustituido por edintorg:hasOrganizationStatus en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. Replaced by edintorg:hasOrganizationStatus in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#nivelAdministracion">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones#hasAdministrationLevel"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. Sustituido por edintorg:hasAdministrationLevel en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. Replaced by edintorg:hasAdministrationLevel in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#tipoEntidad">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones#hasOrganizationType"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. Sustituido por edintorg:hasOrganizationType en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. Replaced by edintorg:hasOrganizationType in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#unidadRaiz">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones#dependsOnRoot"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. Sustituido por edintorg:dependsOnRoot en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. Replaced by edintorg:dependsOnRoot in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#disposicionLegal">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones#legalProvision"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. Sustituido por edintorg:legalProvision en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. Replaced by edintorg:legalProvision in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#identificadorExterno">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones#externalIdentifier"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. Sustituido por edintorg:externalIdentifier en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. Replaced by edintorg:externalIdentifier in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#nivelJerarquico">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones#hierarchicalLevel"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. Sustituido por edintorg:hierarchicalLevel en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. Replaced by edintorg:hierarchicalLevel in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#observacionBaja">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <dcterms:isReplacedBy rdf:resource="https://edint.es/def/organizaciones#deregistrationNote"/>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. Sustituido por edintorg:deregistrationNote en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. Replaced by edintorg:deregistrationNote in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#diasInhabiles">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. No tiene equivalente en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. It has no equivalent in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#horarioAtencion">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. No tiene equivalente en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. It has no equivalent in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+    <rdf:Description xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" rdf:about="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/organizacion#otroContacto">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <skos:historyNote xml:lang="es">Término deprecado en noviembre de 2026. No tiene equivalente en la Ontología EDINT de Organizaciones.</skos:historyNote>
+        <skos:historyNote xml:lang="en">Term deprecated in November 2026. It has no equivalent in the EDINT Organizations ontology.</skos:historyNote>
+    </rdf:Description>
+
 </rdf:RDF>
 
 
